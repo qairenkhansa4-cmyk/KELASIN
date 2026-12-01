@@ -1,0 +1,483 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public class profile and role record for a logged-in student or class officer (no PII).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "absenNumber": {
+          "type": "integer"
+        },
+        "nis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "className": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "role": {
+          "type": "string",
+          "enum": ["siswa", "bendahara", "admin"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "absenNumber", "nis", "className", "role", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII document storing the user's school or Google email address.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 150
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "updatedAt"]
+    },
+    "StudentRoster": {
+      "title": "StudentRoster",
+      "description": "Student entry in the class attendance and Uang Kas checklist.",
+      "type": "object",
+      "properties": {
+        "absen": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "nis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "classCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["absen", "name", "nis", "classCode", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "Class subject metadata including teacher name, room, and weekly hours.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "teacher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "room": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "hoursPerWeek": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["code", "name", "teacher", "room", "hoursPerWeek", "description", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "ScheduleSlot": {
+      "title": "ScheduleSlot",
+      "description": "Weekly class schedule entry referencing a Subject document.",
+      "type": "object",
+      "properties": {
+        "day": {
+          "type": "string",
+          "enum": ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"]
+        },
+        "dayOrder": {
+          "type": "integer"
+        },
+        "startTime": {
+          "type": "string",
+          "pattern": "^[0-2][0-9]:[0-5][0-9]$",
+          "maxLength": 5
+        },
+        "endTime": {
+          "type": "string",
+          "pattern": "^[0-2][0-9]:[0-5][0-9]$",
+          "maxLength": 5
+        },
+        "subjectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "teacher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "room": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["day", "dayOrder", "startTime", "endTime", "subjectId", "subjectName", "teacher", "room", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "ClassActivity": {
+      "title": "ClassActivity",
+      "description": "Class announcement, event, piket schedule, or shared task.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Pengumuman", "Kegiatan", "Tugas", "Piket"]
+        },
+        "eventDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "maxLength": 10
+        },
+        "location": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "isPinned": {
+          "type": "boolean"
+        },
+        "authorName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["title", "category", "eventDate", "location", "description", "isPinned", "authorName", "authorUid", "visibility", "createdAt", "updatedAt"]
+    },
+    "CashRecord": {
+      "title": "CashRecord",
+      "description": "Monthly Uang Kas checklist per student divided into 4 weeks at Rp 5.000 per week.",
+      "type": "object",
+      "properties": {
+        "monthKey": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$",
+          "maxLength": 7
+        },
+        "studentId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "studentName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "studentAbsen": {
+          "type": "integer"
+        },
+        "week1": {
+          "type": "boolean"
+        },
+        "week2": {
+          "type": "boolean"
+        },
+        "week3": {
+          "type": "boolean"
+        },
+        "week4": {
+          "type": "boolean"
+        },
+        "weeklyAmount": {
+          "type": "integer"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["monthKey", "studentId", "studentName", "studentAbsen", "week1", "week2", "week3", "week4", "weeklyAmount", "note", "visibility", "updatedBy", "createdAt", "updatedAt"]
+    },
+    "CashExpense": {
+      "title": "CashExpense",
+      "description": "Class treasury expense log managed by the Bendahara for transparent reporting.",
+      "type": "object",
+      "properties": {
+        "monthKey": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$",
+          "maxLength": 7
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "amount": {
+          "type": "integer"
+        },
+        "expenseDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "maxLength": 10
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["class"]
+        },
+        "recordedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "recordedByName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["monthKey", "title", "amount", "expenseDate", "note", "visibility", "recordedBy", "recordedByName", "createdAt", "updatedAt"]
+    },
+    "ClassConfig": {
+      "title": "ClassConfig",
+      "description": "Global class metadata and weekly cash fee configuration.",
+      "type": "object",
+      "properties": {
+        "className": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "schoolName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "academicYear": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "homeroomTeacher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "weeklyFee": {
+          "type": "integer"
+        },
+        "seeded": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["className", "schoolName", "academicYear", "homeroomTeacher", "weeklyFee", "seeded", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Class profile and RBAC role per user (excludes PII)."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Private PII subcollection isolated per user."
+    },
+    "/students/{studentId}": {
+      "schema": { "$ref": "#/entities/StudentRoster" },
+      "description": "Class student roster for Uang Kas tracking."
+    },
+    "/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/Subject" },
+      "description": "Subject catalog for the class."
+    },
+    "/schedules/{scheduleId}": {
+      "schema": { "$ref": "#/entities/ScheduleSlot" },
+      "description": "Weekly timetable entries linked to subjects."
+    },
+    "/activities/{activityId}": {
+      "schema": { "$ref": "#/entities/ClassActivity" },
+      "description": "Class announcements, events, tasks, and piket notes."
+    },
+    "/cash_records/{recordId}": {
+      "schema": { "$ref": "#/entities/CashRecord" },
+      "description": "Monthly 4-week Uang Kas payment checklist per student."
+    },
+    "/cash_expenses/{expenseId}": {
+      "schema": { "$ref": "#/entities/CashExpense" },
+      "description": "Class treasury expense entries recorded by Bendahara."
+    },
+    "/class_config/{configId}": {
+      "schema": { "$ref": "#/entities/ClassConfig" },
+      "description": "Class configuration document."
+    }
+  }
+}

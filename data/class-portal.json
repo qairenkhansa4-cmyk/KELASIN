@@ -1,0 +1,2332 @@
+{
+  "seedVersion": "sman1tasik-x03-v1",
+  "classConfig": {
+    "className": "X-03",
+    "schoolName": "SMA Negeri 1 Tasikmalaya",
+    "academicYear": "2025/2026",
+    "semester": "Semester Ganjil",
+    "homeroomTeacher": "Susi Yahara, S.S.",
+    "guruWali": "Feronika Sryudha Wihardyantie, S.Pd.",
+    "weeklyFee": 5000,
+    "strukturKelas": {
+      "ketuaMurid": "Raya Fauzan Nurjamil",
+      "wakilKetuaMurid": "Muhammad Haikal Lutviansyah",
+      "sekretaris1": "Patrialis Nur Agni Al-hasby",
+      "sekretaris2": "Kiandra Irwana Putri",
+      "bendahara1": "Armina Mutiara Azzahara",
+      "bendahara2": "Muhammad Syahbi Albian Sururi"
+    },
+    "jadwalPiket": [
+      {
+        "day": "Senin",
+        "members": [
+          "Belva",
+          "Fadli",
+          "M. Subhan",
+          "Qairen",
+          "Sayu",
+          "Zahra"
+        ]
+      },
+      {
+        "day": "Selasa",
+        "members": [
+          "Armina",
+          "Arvel",
+          "Cheyza",
+          "Fadila",
+          "M. Fawwaz",
+          "Riri",
+          "Sabitah"
+        ]
+      },
+      {
+        "day": "Rabu",
+        "members": [
+          "Alvito",
+          "M. Haikal",
+          "M. Syahbi",
+          "Nafiddien",
+          "Najila",
+          "Riyana",
+          "Widiyana"
+        ]
+      },
+      {
+        "day": "Kamis",
+        "members": [
+          "Adreena",
+          "Faaiq",
+          "Ghina",
+          "Kiandra",
+          "M. El Qowiyul",
+          "Rayhan"
+        ]
+      },
+      {
+        "day": "Jumat",
+        "members": [
+          "Lady",
+          "M. Wafa",
+          "Patrialis",
+          "Pranajabanu",
+          "Ratu",
+          "Raya"
+        ]
+      }
+    ]
+  },
+  "students": [
+    {
+      "id": "siswa-01",
+      "absen": 1,
+      "name": "Adreena Khayla Raissa",
+      "nis": "0113256570",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-02",
+      "absen": 2,
+      "name": "Alvito Santosa Ariabhumi",
+      "nis": "0103453917",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-03",
+      "absen": 3,
+      "name": "Armina Mutiara Azzahara",
+      "nis": "0118240065",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-04",
+      "absen": 4,
+      "name": "Arvel Praditama Firdaus",
+      "nis": "0103052653",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-05",
+      "absen": 5,
+      "name": "Belva Nimeesha Pahlevi",
+      "nis": "0113297205",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-06",
+      "absen": 6,
+      "name": "Cheyza Laila Majidah",
+      "nis": "0109363290",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-07",
+      "absen": 7,
+      "name": "Faa'iq Abdul Khosi",
+      "nis": "0103368164",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-08",
+      "absen": 8,
+      "name": "Fadila Nur Faizah",
+      "nis": "0107015994",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-09",
+      "absen": 9,
+      "name": "Fadli Muhammad Hafizh",
+      "nis": "0108774778",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-10",
+      "absen": 10,
+      "name": "Ghina Uswah Karima",
+      "nis": "3113495378",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-11",
+      "absen": 11,
+      "name": "Kiandra Iwana Putri",
+      "nis": "0109738291",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-12",
+      "absen": 12,
+      "name": "Lady Calysta Rachma Dyantika",
+      "nis": "0108664523",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-13",
+      "absen": 13,
+      "name": "Muhammad El Qowiyyul Amin",
+      "nis": "0117547434",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-14",
+      "absen": 14,
+      "name": "Muhammad Fawwaz Dzakir",
+      "nis": "0118374643",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-15",
+      "absen": 15,
+      "name": "Muhammad Haikal Lutviansyah",
+      "nis": "0103656535",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-16",
+      "absen": 16,
+      "name": "Muhammad Subhan Wildan Fauzi",
+      "nis": "0109277588",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-17",
+      "absen": 17,
+      "name": "Muhammad Syahbi Albiyan Sururi",
+      "nis": "0108368556",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-18",
+      "absen": 18,
+      "name": "Muhammad Wafa Rahiq Makhtum",
+      "nis": "0105440503",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-19",
+      "absen": 19,
+      "name": "Nafiddien Maliyana",
+      "nis": "0126347196",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-20",
+      "absen": 20,
+      "name": "Najila Alfia Mumtaz",
+      "nis": "0104749639",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-21",
+      "absen": 21,
+      "name": "Patrialis Nur Agni Al Hasby",
+      "nis": "0113965873",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-22",
+      "absen": 22,
+      "name": "Pranaja Banu Abhirama",
+      "nis": "0105081996",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-23",
+      "absen": 23,
+      "name": "Qairen Khansa Shafiradewi",
+      "nis": "0119277277",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-24",
+      "absen": 24,
+      "name": "Ratu Diena Yasmin",
+      "nis": "0115261702",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-25",
+      "absen": 25,
+      "name": "Raya Fauzan Nurjamil",
+      "nis": "0112105304",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-26",
+      "absen": 26,
+      "name": "Rayhan Mahardika Putra",
+      "nis": "0101613855",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-27",
+      "absen": 27,
+      "name": "Riri Huriati Azra",
+      "nis": "0109882561",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-28",
+      "absen": 28,
+      "name": "Riyana Ardefta Afriliani",
+      "nis": "0102618516",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-29",
+      "absen": 29,
+      "name": "Sabitah Aruna Widyatamaka",
+      "nis": "0119302107",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-30",
+      "absen": 30,
+      "name": "Sayu Ngurah Muqit Indraprameswari",
+      "nis": "0115364015",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-31",
+      "absen": 31,
+      "name": "Widyana Althafunnisa",
+      "nis": "0108392227",
+      "classCode": "X-03"
+    },
+    {
+      "id": "siswa-32",
+      "absen": 32,
+      "name": "Zahra Mufida Syahida",
+      "nis": "0117725529",
+      "classCode": "X-03"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "mapel-bsun",
+      "code": "BSUN",
+      "name": "Bahasa Sunda",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Bahasa dan sastra Sunda serta komunikasi daerah."
+    },
+    {
+      "id": "mapel-mtk",
+      "code": "MTK",
+      "name": "Matematika",
+      "teacher": "Hilman Fauzi Rahmatiah, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 4,
+      "description": "Eksponen, logaritma, barisan deret, dan sistem persamaan."
+    },
+    {
+      "id": "mapel-inf",
+      "code": "INF",
+      "name": "Informatika",
+      "teacher": "Iwan Suryana, S.Pd.",
+      "room": "Lab Informatika",
+      "hoursPerWeek": 2,
+      "description": "Berpikir komputasional, algoritma dasar, dan sistem komputer."
+    },
+    {
+      "id": "mapel-kka",
+      "code": "KKA",
+      "name": "Koding dan Kecerdasan Artifisial",
+      "teacher": "Wina Wulansari, S.Pd.",
+      "room": "Lab Komputer",
+      "hoursPerWeek": 2,
+      "description": "Pemrograman dasar dan pengenalan kecerdasan artifisial."
+    },
+    {
+      "id": "mapel-geo",
+      "code": "GEO",
+      "name": "Geografi",
+      "teacher": "Ujang Jerry Melica, S.Pd., M.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Konsep dasar geografi, pemetaan, dan dinamika litosfer."
+    },
+    {
+      "id": "mapel-ppkn",
+      "code": "PPKN",
+      "name": "Pendidikan Pancasila",
+      "teacher": "Peti Puspitasari, S.H.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Nilai Pancasila, konstitusi, dan kesadaran berbangsa."
+    },
+    {
+      "id": "mapel-bk",
+      "code": "BK",
+      "name": "Bimbingan Konseling",
+      "teacher": "Indah Nira Natalia, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 1,
+      "description": "Pengembangan diri, perencanaan belajar, dan bimbingan karier."
+    },
+    {
+      "id": "mapel-bing",
+      "code": "BING",
+      "name": "Bahasa Inggris",
+      "teacher": "Nisa El Fitri, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 3,
+      "description": "Recount text, descriptive text, dan academic speaking."
+    },
+    {
+      "id": "mapel-bind",
+      "code": "BIND",
+      "name": "Bahasa Indonesia",
+      "teacher": "Deki Giatama, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 3,
+      "description": "Teks laporan hasil observasi, anekdot, dan hikayat."
+    },
+    {
+      "id": "mapel-pjok",
+      "code": "PJOK",
+      "name": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "teacher": "Amaia Francisca Yudistia, S.Pd.",
+      "room": "Lapangan Olahraga",
+      "hoursPerWeek": 3,
+      "description": "Kebugaran jasmani, permainan bola besar, dan atletik."
+    },
+    {
+      "id": "mapel-pkwu",
+      "code": "PKWU",
+      "name": "Prakarya dan Kewirausahaan",
+      "teacher": "Hj. Rinin Anggriani, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Kerajinan berbasis budaya lokal dan dasar kewirausahaan."
+    },
+    {
+      "id": "mapel-eko",
+      "code": "EKO",
+      "name": "Ekonomi",
+      "teacher": "Gina Pertiwi, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 3,
+      "description": "Ilmu ekonomi dasar, kelangkaan, dan mekanisme pasar."
+    },
+    {
+      "id": "mapel-bio",
+      "code": "BIO",
+      "name": "Biologi",
+      "teacher": "Anna Pertiwi, S.Pd.",
+      "room": "Lab Biologi",
+      "hoursPerWeek": 3,
+      "description": "Keanekaragaman hayati, virus, dan ekosistem."
+    },
+    {
+      "id": "mapel-sej",
+      "code": "SEJ",
+      "name": "Sejarah",
+      "teacher": "Feronika Sryudha Whardiyantie, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Konsep ilmu sejarah dan peradaban awal Nusantara."
+    },
+    {
+      "id": "mapel-sos",
+      "code": "SOS",
+      "name": "Sosiologi",
+      "teacher": "Yosep Sandy Faturahman, S.Pd.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Interaksi sosial, nilai, norma, dan gejala sosial."
+    },
+    {
+      "id": "mapel-kim",
+      "code": "KIM",
+      "name": "Kimia",
+      "teacher": "Simi Wahyuni, S.Pd.",
+      "room": "Lab Kimia",
+      "hoursPerWeek": 3,
+      "description": "Struktur atom, sistem periodik unsur, dan ikatan kimia."
+    },
+    {
+      "id": "mapel-fis",
+      "code": "FIS",
+      "name": "Fisika",
+      "teacher": "Nurma Mahendra Sani, S.Si.",
+      "room": "Lab Fisika",
+      "hoursPerWeek": 3,
+      "description": "Pengukuran, besaran satuan, dan prinsip kerja ilmiah."
+    },
+    {
+      "id": "mapel-pabp",
+      "code": "PABP",
+      "name": "Pendidikan Agama dan Budi Pekerti",
+      "teacher": "Acep Maman, S.Ag.",
+      "room": "Ruang X-03",
+      "hoursPerWeek": 2,
+      "description": "Pendidikan akhlak, ibadah, dan budi pekerti luhur."
+    },
+    {
+      "id": "mapel-keg",
+      "code": "SATAS",
+      "name": "Kegiatan Sekolah & Pembiasaan",
+      "teacher": "Susi Yahara, S.S. / Tim Sekolah",
+      "room": "SMA Negeri 1 Tasikmalaya",
+      "hoursPerWeek": 10,
+      "description": "Habit Karakter, Literasi, Kewalikelasan, SATAS Kidemang, Tadarus, Makan Bergizi Gratis, dan Salat Berjamaah."
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sen-01",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "06:00",
+      "endTime": "06:30",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Pintu Gerbang / Habit Karakter / Literasi",
+      "teacher": "Tim Ketertiban",
+      "room": "Gerbang & Ruang X-03"
+    },
+    {
+      "id": "sen-02",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "06:30",
+      "endTime": "08:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Upacara / Satas Exion / Sharing Session",
+      "teacher": "Tim Sekolah",
+      "room": "Lapangan Utama"
+    },
+    {
+      "id": "sen-03",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "08:00",
+      "endTime": "08:40",
+      "subjectId": "mapel-keg",
+      "subjectName": "Kewalikelasan (Satuan Seni Berseka - Satas Kidemang)",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-04",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "08:40",
+      "endTime": "09:20",
+      "subjectId": "mapel-keg",
+      "subjectName": "Kewalikelasan (Tadarus - Poe Ibu - Konseling)",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-05",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "09:20",
+      "endTime": "10:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Makan Bergizi Gratis",
+      "teacher": "Panitia Kelas",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-06",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "10:00",
+      "endTime": "10:45",
+      "subjectId": "mapel-bsun",
+      "subjectName": "Bahasa Sunda",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-07",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "10:45",
+      "endTime": "11:30",
+      "subjectId": "mapel-bsun",
+      "subjectName": "Bahasa Sunda",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-08",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "11:30",
+      "endTime": "12:35",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Dzuhur Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "sen-09",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "12:35",
+      "endTime": "13:10",
+      "subjectId": "mapel-mtk",
+      "subjectName": "Matematika",
+      "teacher": "Hilman Fauzi Rahmatiah, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-10",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "13:10",
+      "endTime": "13:45",
+      "subjectId": "mapel-mtk",
+      "subjectName": "Matematika",
+      "teacher": "Hilman Fauzi Rahmatiah, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sen-11",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "13:45",
+      "endTime": "14:20",
+      "subjectId": "mapel-inf",
+      "subjectName": "Informatika",
+      "teacher": "Iwan Suryana, S.Pd.",
+      "room": "Lab Informatika"
+    },
+    {
+      "id": "sen-12",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "14:20",
+      "endTime": "15:00",
+      "subjectId": "mapel-inf",
+      "subjectName": "Informatika",
+      "teacher": "Iwan Suryana, S.Pd.",
+      "room": "Lab Informatika"
+    },
+    {
+      "id": "sen-13",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "15:00",
+      "endTime": "15:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Asar Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "sen-14",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Pulang",
+      "teacher": "Wali Kelas",
+      "room": "SMA Negeri 1 Tasikmalaya"
+    },
+    {
+      "id": "sen-15",
+      "day": "Senin",
+      "dayOrder": 1,
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Gerbang",
+      "teacher": "Keamanan Sekolah",
+      "room": "Gerbang Sekolah"
+    },
+    {
+      "id": "sel-01",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "06:00",
+      "endTime": "06:30",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Pintu Gerbang / Habit Karakter / Literasi",
+      "teacher": "Tim Ketertiban",
+      "room": "Gerbang & Ruang X-03"
+    },
+    {
+      "id": "sel-02",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "06:30",
+      "endTime": "06:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "SATAS Kidemang - Tadarus dan Poe Ibu",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-03",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "06:45",
+      "endTime": "07:25",
+      "subjectId": "mapel-kka",
+      "subjectName": "Koding dan Kecerdasan Artifisial",
+      "teacher": "Wina Wulansari, S.Pd.",
+      "room": "Lab Komputer"
+    },
+    {
+      "id": "sel-04",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "07:25",
+      "endTime": "08:05",
+      "subjectId": "mapel-kka",
+      "subjectName": "Koding dan Kecerdasan Artifisial",
+      "teacher": "Wina Wulansari, S.Pd.",
+      "room": "Lab Komputer"
+    },
+    {
+      "id": "sel-05",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "08:05",
+      "endTime": "08:45",
+      "subjectId": "mapel-geo",
+      "subjectName": "Geografi",
+      "teacher": "Ujang Jerry Melica, S.Pd., M.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-06",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "08:45",
+      "endTime": "09:25",
+      "subjectId": "mapel-geo",
+      "subjectName": "Geografi",
+      "teacher": "Ujang Jerry Melica, S.Pd., M.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-07",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subjectId": "mapel-keg",
+      "subjectName": "Istirahat & Makan Bergizi Gratis",
+      "teacher": "Panitia Kelas",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-08",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "10:10",
+      "endTime": "10:50",
+      "subjectId": "mapel-ppkn",
+      "subjectName": "Pendidikan Pancasila",
+      "teacher": "Peti Puspitasari, S.H.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-09",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "10:50",
+      "endTime": "11:30",
+      "subjectId": "mapel-ppkn",
+      "subjectName": "Pendidikan Pancasila",
+      "teacher": "Peti Puspitasari, S.H.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-10",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "11:30",
+      "endTime": "12:35",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Dzuhur Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "sel-11",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "12:35",
+      "endTime": "13:10",
+      "subjectId": "mapel-bk",
+      "subjectName": "Bimbingan Konseling",
+      "teacher": "Indah Nira Natalia, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-12",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "13:10",
+      "endTime": "13:45",
+      "subjectId": "mapel-bing",
+      "subjectName": "Bahasa Inggris",
+      "teacher": "Nisa El Fitri, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-13",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "13:45",
+      "endTime": "14:20",
+      "subjectId": "mapel-bing",
+      "subjectName": "Bahasa Inggris",
+      "teacher": "Nisa El Fitri, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-14",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "14:20",
+      "endTime": "15:00",
+      "subjectId": "mapel-bing",
+      "subjectName": "Bahasa Inggris",
+      "teacher": "Nisa El Fitri, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "sel-15",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "15:00",
+      "endTime": "15:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Asar Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "sel-16",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Kegiatan Kosong",
+      "teacher": "-",
+      "room": "SMA Negeri 1 Tasikmalaya"
+    },
+    {
+      "id": "sel-17",
+      "day": "Selasa",
+      "dayOrder": 2,
+      "startTime": "17:00",
+      "endTime": "17:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Gerbang",
+      "teacher": "Keamanan Sekolah",
+      "room": "Gerbang Sekolah"
+    },
+    {
+      "id": "rab-01",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "06:00",
+      "endTime": "06:30",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Pintu Gerbang / Habit Karakter / Literasi",
+      "teacher": "Tim Ketertiban",
+      "room": "Gerbang & Ruang X-03"
+    },
+    {
+      "id": "rab-02",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "06:30",
+      "endTime": "06:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "SATAS Kidemang - Tadarus dan Poe Ibu",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-03",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "06:45",
+      "endTime": "07:25",
+      "subjectId": "mapel-bind",
+      "subjectName": "Bahasa Indonesia",
+      "teacher": "Deki Giatama, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-04",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "07:25",
+      "endTime": "08:05",
+      "subjectId": "mapel-bind",
+      "subjectName": "Bahasa Indonesia",
+      "teacher": "Deki Giatama, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-05",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "08:05",
+      "endTime": "08:45",
+      "subjectId": "mapel-bind",
+      "subjectName": "Bahasa Indonesia",
+      "teacher": "Deki Giatama, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-06",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "08:45",
+      "endTime": "09:25",
+      "subjectId": "mapel-pjok",
+      "subjectName": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "teacher": "Amaia Francisca Yudistia, S.Pd.",
+      "room": "Lapangan Olahraga"
+    },
+    {
+      "id": "rab-07",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subjectId": "mapel-keg",
+      "subjectName": "Istirahat & Makan Bergizi Gratis",
+      "teacher": "Panitia Kelas",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-08",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "10:10",
+      "endTime": "10:50",
+      "subjectId": "mapel-pjok",
+      "subjectName": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "teacher": "Amaia Francisca Yudistia, S.Pd.",
+      "room": "Lapangan Olahraga"
+    },
+    {
+      "id": "rab-09",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "10:50",
+      "endTime": "11:30",
+      "subjectId": "mapel-pjok",
+      "subjectName": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "teacher": "Amaia Francisca Yudistia, S.Pd.",
+      "room": "Lapangan Olahraga"
+    },
+    {
+      "id": "rab-10",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "11:30",
+      "endTime": "12:35",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Dzuhur Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "rab-11",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "12:35",
+      "endTime": "13:10",
+      "subjectId": "mapel-pkwu",
+      "subjectName": "Prakarya dan Kewirausahaan",
+      "teacher": "Hj. Rinin Anggriani, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-12",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "13:10",
+      "endTime": "13:45",
+      "subjectId": "mapel-pkwu",
+      "subjectName": "Prakarya dan Kewirausahaan",
+      "teacher": "Hj. Rinin Anggriani, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-13",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "13:45",
+      "endTime": "14:20",
+      "subjectId": "mapel-mtk",
+      "subjectName": "Matematika",
+      "teacher": "Hilman Fauzi Rahmatiah, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-14",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "14:20",
+      "endTime": "15:00",
+      "subjectId": "mapel-mtk",
+      "subjectName": "Matematika",
+      "teacher": "Hilman Fauzi Rahmatiah, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "rab-15",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "15:00",
+      "endTime": "15:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Asar Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "rab-16",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Kegiatan Kosong",
+      "teacher": "-",
+      "room": "SMA Negeri 1 Tasikmalaya"
+    },
+    {
+      "id": "rab-17",
+      "day": "Rabu",
+      "dayOrder": 3,
+      "startTime": "17:00",
+      "endTime": "17:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Pulang & Tutup Gerbang",
+      "teacher": "Keamanan Sekolah",
+      "room": "Gerbang Sekolah"
+    },
+    {
+      "id": "kam-01",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "06:00",
+      "endTime": "06:30",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Pintu Gerbang / Habit Karakter / Literasi",
+      "teacher": "Tim Ketertiban",
+      "room": "Gerbang & Ruang X-03"
+    },
+    {
+      "id": "kam-02",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "06:30",
+      "endTime": "06:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "SATAS Kidemang - Tadarus dan Poe Ibu",
+      "teacher": "Susi Yahara, S.S.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-03",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "06:45",
+      "endTime": "07:25",
+      "subjectId": "mapel-eko",
+      "subjectName": "Ekonomi",
+      "teacher": "Gina Pertiwi, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-04",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "07:25",
+      "endTime": "08:05",
+      "subjectId": "mapel-eko",
+      "subjectName": "Ekonomi",
+      "teacher": "Gina Pertiwi, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-05",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "08:05",
+      "endTime": "08:45",
+      "subjectId": "mapel-eko",
+      "subjectName": "Ekonomi",
+      "teacher": "Gina Pertiwi, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-06",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "08:45",
+      "endTime": "09:25",
+      "subjectId": "mapel-bio",
+      "subjectName": "Biologi",
+      "teacher": "Anna Pertiwi, S.Pd.",
+      "room": "Lab Biologi"
+    },
+    {
+      "id": "kam-07",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "subjectId": "mapel-keg",
+      "subjectName": "Istirahat & Makan Bergizi Gratis",
+      "teacher": "Panitia Kelas",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-08",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "10:10",
+      "endTime": "10:50",
+      "subjectId": "mapel-bio",
+      "subjectName": "Biologi",
+      "teacher": "Anna Pertiwi, S.Pd.",
+      "room": "Lab Biologi"
+    },
+    {
+      "id": "kam-09",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "10:50",
+      "endTime": "11:30",
+      "subjectId": "mapel-bio",
+      "subjectName": "Biologi",
+      "teacher": "Anna Pertiwi, S.Pd.",
+      "room": "Lab Biologi"
+    },
+    {
+      "id": "kam-10",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "11:30",
+      "endTime": "12:35",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Dzuhur Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "kam-11",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "12:35",
+      "endTime": "13:10",
+      "subjectId": "mapel-sej",
+      "subjectName": "Sejarah",
+      "teacher": "Feronika Sryudha Whardiyantie, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-12",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "13:10",
+      "endTime": "13:45",
+      "subjectId": "mapel-sej",
+      "subjectName": "Sejarah",
+      "teacher": "Feronika Sryudha Whardiyantie, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-13",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "13:45",
+      "endTime": "14:20",
+      "subjectId": "mapel-sos",
+      "subjectName": "Sosiologi",
+      "teacher": "Yosep Sandy Faturahman, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-14",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "14:20",
+      "endTime": "15:00",
+      "subjectId": "mapel-sos",
+      "subjectName": "Sosiologi",
+      "teacher": "Yosep Sandy Faturahman, S.Pd.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "kam-15",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "15:00",
+      "endTime": "15:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Asar Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "kam-16",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "subjectId": "mapel-keg",
+      "subjectName": "Kegiatan Kosong",
+      "teacher": "-",
+      "room": "SMA Negeri 1 Tasikmalaya"
+    },
+    {
+      "id": "kam-17",
+      "day": "Kamis",
+      "dayOrder": 4,
+      "startTime": "17:00",
+      "endTime": "17:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Pulang & Tutup Gerbang",
+      "teacher": "Keamanan Sekolah",
+      "room": "Gerbang Sekolah"
+    },
+    {
+      "id": "jum-01",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "06:00",
+      "endTime": "06:30",
+      "subjectId": "mapel-keg",
+      "subjectName": "Tutup Pintu Gerbang / Habit Karakter / Literasi",
+      "teacher": "Tim Ketertiban",
+      "room": "Gerbang & Ruang X-03"
+    },
+    {
+      "id": "jum-02",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "06:30",
+      "endTime": "07:10",
+      "subjectId": "mapel-keg",
+      "subjectName": "Sehat Jiwa Raga (Doa Bersama Lintas Agama & Budi Pekerti)",
+      "teacher": "Tim Sekolah",
+      "room": "Lapangan Utama"
+    },
+    {
+      "id": "jum-03",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "07:10",
+      "endTime": "07:50",
+      "subjectId": "mapel-keg",
+      "subjectName": "Sehat Jiwa Raga (Doa Bersama Lintas Agama & Budi Pekerti)",
+      "teacher": "Tim Sekolah",
+      "room": "Lapangan Utama"
+    },
+    {
+      "id": "jum-04",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "07:50",
+      "endTime": "08:50",
+      "subjectId": "mapel-keg",
+      "subjectName": "Makan Bergizi Gratis & Istirahat",
+      "teacher": "Panitia Kelas",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "jum-05",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "08:50",
+      "endTime": "09:30",
+      "subjectId": "mapel-kim",
+      "subjectName": "Kimia",
+      "teacher": "Simi Wahyuni, S.Pd.",
+      "room": "Lab Kimia"
+    },
+    {
+      "id": "jum-06",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "09:30",
+      "endTime": "10:10",
+      "subjectId": "mapel-kim",
+      "subjectName": "Kimia",
+      "teacher": "Simi Wahyuni, S.Pd.",
+      "room": "Lab Kimia"
+    },
+    {
+      "id": "jum-07",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "10:10",
+      "endTime": "10:50",
+      "subjectId": "mapel-kim",
+      "subjectName": "Kimia",
+      "teacher": "Simi Wahyuni, S.Pd.",
+      "room": "Lab Kimia"
+    },
+    {
+      "id": "jum-08",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "10:50",
+      "endTime": "11:30",
+      "subjectId": "mapel-fis",
+      "subjectName": "Fisika",
+      "teacher": "Nurma Mahendra Sani, S.Si.",
+      "room": "Lab Fisika"
+    },
+    {
+      "id": "jum-09",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "11:30",
+      "endTime": "11:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Persiapan Salat Dzuhur - Jumat-Cermin",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "jum-10",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "11:45",
+      "endTime": "12:35",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Dzuhur - Jumat-Cermin & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    },
+    {
+      "id": "jum-11",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "12:35",
+      "endTime": "13:10",
+      "subjectId": "mapel-fis",
+      "subjectName": "Fisika",
+      "teacher": "Nurma Mahendra Sani, S.Si.",
+      "room": "Lab Fisika"
+    },
+    {
+      "id": "jum-12",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "13:10",
+      "endTime": "13:50",
+      "subjectId": "mapel-fis",
+      "subjectName": "Fisika",
+      "teacher": "Nurma Mahendra Sani, S.Si.",
+      "room": "Lab Fisika"
+    },
+    {
+      "id": "jum-13",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "13:50",
+      "endTime": "14:25",
+      "subjectId": "mapel-pabp",
+      "subjectName": "Pendidikan Agama dan Budi Pekerti",
+      "teacher": "Acep Maman, S.Ag.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "jum-14",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "14:25",
+      "endTime": "15:00",
+      "subjectId": "mapel-pabp",
+      "subjectName": "Pendidikan Agama dan Budi Pekerti",
+      "teacher": "Acep Maman, S.Ag.",
+      "room": "Ruang X-03"
+    },
+    {
+      "id": "jum-15",
+      "day": "Jumat",
+      "dayOrder": 5,
+      "startTime": "15:00",
+      "endTime": "15:45",
+      "subjectId": "mapel-keg",
+      "subjectName": "Salat Asar Berjamaah & Istirahat",
+      "teacher": "Tim Keagamaan",
+      "room": "Masjid Sekolah"
+    }
+  ],
+  "activities": [
+    {
+      "id": "keg-struktur-x03",
+      "title": "Struktur Pengurus Kelas X-03 Tahun Ajaran 2025/2026",
+      "category": "Pengumuman",
+      "eventDate": "2026-12-01",
+      "location": "Ruang X-03 · SMAN 1 Tasikmalaya",
+      "description": "Wali Kelas: Susi Yahara, S.S.\nGuru Wali: Feronika Sryudha Wihardyantie, S.Pd.\nKetua Murid: Raya Fauzan Nurjamil\nWakil Ketua Murid: Muhammad Haikal Lutviansyah\nSekretaris I: Patrialis Nur Agni Al-hasby\nSekretaris II: Kiandra Irwana Putri\nBendahara I: Armina Mutiara Azzahara\nBendahara II: Muhammad Syahbi Albian Sururi",
+      "isPinned": true,
+      "authorName": "Susi Yahara, S.S.",
+      "authorRole": "wali_kelas",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "keg-piket-x03",
+      "title": "Jadwal Piket Kebersihan Kelas X-03 (Senin – Jumat)",
+      "category": "Piket",
+      "eventDate": "2026-12-01",
+      "location": "Ruang X-03",
+      "description": "Senin: Belva, Fadli, M. Subhan, Qairen, Sayu, Zahra\nSelasa: Armina, Arvel, Cheyza, Fadila, M. Fawwaz, Riri, Sabitah\nRabu: Alvito, M. Haikal, M. Syahbi, Nafiddien, Najila, Riyana, Widiyana\nKamis: Adreena, Faaiq, Ghina, Kiandra, M. El Qowiyul, Rayhan\nJumat: Lady, M. Wafa, Patrialis, Pranajabanu, Ratu, Raya",
+      "isPinned": true,
+      "authorName": "Patrialis Nur Agni Al Hasby",
+      "authorRole": "sekretaris",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "keg-habit-pagi",
+      "title": "Pembiasaan Pagi: Tutup Gerbang 06.30 & SATAS Kidemang",
+      "category": "Kegiatan",
+      "eventDate": "2026-12-01",
+      "location": "SMA Negeri 1 Tasikmalaya",
+      "description": "Seluruh siswa X-03 hadir sebelum pukul 06.30 WIB untuk kegiatan Habit Karakter, Literasi, Tadarus, dan Poe Ibu.",
+      "isPinned": false,
+      "authorName": "Raya Fauzan Nurjamil",
+      "authorRole": "ketua_kelas",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "2026-12-01_siswa-01",
+      "date": "2026-12-01",
+      "studentId": "siswa-01",
+      "studentName": "Adreena Khayla Raissa",
+      "studentAbsen": 1,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-02",
+      "date": "2026-12-01",
+      "studentId": "siswa-02",
+      "studentName": "Alvito Santosa Ariabhumi",
+      "studentAbsen": 2,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-03",
+      "date": "2026-12-01",
+      "studentId": "siswa-03",
+      "studentName": "Armina Mutiara Azzahara",
+      "studentAbsen": 3,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-04",
+      "date": "2026-12-01",
+      "studentId": "siswa-04",
+      "studentName": "Arvel Praditama Firdaus",
+      "studentAbsen": 4,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-05",
+      "date": "2026-12-01",
+      "studentId": "siswa-05",
+      "studentName": "Belva Nimeesha Pahlevi",
+      "studentAbsen": 5,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-06",
+      "date": "2026-12-01",
+      "studentId": "siswa-06",
+      "studentName": "Cheyza Laila Majidah",
+      "studentAbsen": 6,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-07",
+      "date": "2026-12-01",
+      "studentId": "siswa-07",
+      "studentName": "Faa'iq Abdul Khosi",
+      "studentAbsen": 7,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-08",
+      "date": "2026-12-01",
+      "studentId": "siswa-08",
+      "studentName": "Fadila Nur Faizah",
+      "studentAbsen": 8,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-09",
+      "date": "2026-12-01",
+      "studentId": "siswa-09",
+      "studentName": "Fadli Muhammad Hafizh",
+      "studentAbsen": 9,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-10",
+      "date": "2026-12-01",
+      "studentId": "siswa-10",
+      "studentName": "Ghina Uswah Karima",
+      "studentAbsen": 10,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-11",
+      "date": "2026-12-01",
+      "studentId": "siswa-11",
+      "studentName": "Kiandra Iwana Putri",
+      "studentAbsen": 11,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-12",
+      "date": "2026-12-01",
+      "studentId": "siswa-12",
+      "studentName": "Lady Calysta Rachma Dyantika",
+      "studentAbsen": 12,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-13",
+      "date": "2026-12-01",
+      "studentId": "siswa-13",
+      "studentName": "Muhammad El Qowiyyul Amin",
+      "studentAbsen": 13,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-14",
+      "date": "2026-12-01",
+      "studentId": "siswa-14",
+      "studentName": "Muhammad Fawwaz Dzakir",
+      "studentAbsen": 14,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-15",
+      "date": "2026-12-01",
+      "studentId": "siswa-15",
+      "studentName": "Muhammad Haikal Lutviansyah",
+      "studentAbsen": 15,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-16",
+      "date": "2026-12-01",
+      "studentId": "siswa-16",
+      "studentName": "Muhammad Subhan Wildan Fauzi",
+      "studentAbsen": 16,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-17",
+      "date": "2026-12-01",
+      "studentId": "siswa-17",
+      "studentName": "Muhammad Syahbi Albiyan Sururi",
+      "studentAbsen": 17,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-18",
+      "date": "2026-12-01",
+      "studentId": "siswa-18",
+      "studentName": "Muhammad Wafa Rahiq Makhtum",
+      "studentAbsen": 18,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-19",
+      "date": "2026-12-01",
+      "studentId": "siswa-19",
+      "studentName": "Nafiddien Maliyana",
+      "studentAbsen": 19,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-20",
+      "date": "2026-12-01",
+      "studentId": "siswa-20",
+      "studentName": "Najila Alfia Mumtaz",
+      "studentAbsen": 20,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-21",
+      "date": "2026-12-01",
+      "studentId": "siswa-21",
+      "studentName": "Patrialis Nur Agni Al Hasby",
+      "studentAbsen": 21,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-22",
+      "date": "2026-12-01",
+      "studentId": "siswa-22",
+      "studentName": "Pranaja Banu Abhirama",
+      "studentAbsen": 22,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-23",
+      "date": "2026-12-01",
+      "studentId": "siswa-23",
+      "studentName": "Qairen Khansa Shafiradewi",
+      "studentAbsen": 23,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-24",
+      "date": "2026-12-01",
+      "studentId": "siswa-24",
+      "studentName": "Ratu Diena Yasmin",
+      "studentAbsen": 24,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-25",
+      "date": "2026-12-01",
+      "studentId": "siswa-25",
+      "studentName": "Raya Fauzan Nurjamil",
+      "studentAbsen": 25,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-26",
+      "date": "2026-12-01",
+      "studentId": "siswa-26",
+      "studentName": "Rayhan Mahardika Putra",
+      "studentAbsen": 26,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-27",
+      "date": "2026-12-01",
+      "studentId": "siswa-27",
+      "studentName": "Riri Huriati Azra",
+      "studentAbsen": 27,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-28",
+      "date": "2026-12-01",
+      "studentId": "siswa-28",
+      "studentName": "Riyana Ardefta Afriliani",
+      "studentAbsen": 28,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-29",
+      "date": "2026-12-01",
+      "studentId": "siswa-29",
+      "studentName": "Sabitah Aruna Widyatamaka",
+      "studentAbsen": 29,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-30",
+      "date": "2026-12-01",
+      "studentId": "siswa-30",
+      "studentName": "Sayu Ngurah Muqit Indraprameswari",
+      "studentAbsen": 30,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-31",
+      "date": "2026-12-01",
+      "studentId": "siswa-31",
+      "studentName": "Widyana Althafunnisa",
+      "studentAbsen": 31,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12-01_siswa-32",
+      "date": "2026-12-01",
+      "studentId": "siswa-32",
+      "studentName": "Zahra Mufida Syahida",
+      "studentAbsen": 32,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis Nur Agni Al Hasby",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2025-07-21_siswa-01",
+      "date": "2025-07-21",
+      "studentId": "siswa-01",
+      "studentName": "Adreena Khayla Raissa",
+      "studentAbsen": 1,
+      "status": "H",
+      "note": "",
+      "updatedByName": "Patrialis",
+      "updatedAt": "2026-12-01T05:52:30.758Z"
+    }
+  ],
+  "cashRecords": [
+    {
+      "id": "2026-12_siswa-01",
+      "monthKey": "2026-12",
+      "studentId": "siswa-01",
+      "studentName": "Adreena Khayla Raissa",
+      "studentAbsen": 1,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-02",
+      "monthKey": "2026-12",
+      "studentId": "siswa-02",
+      "studentName": "Alvito Santosa Ariabhumi",
+      "studentAbsen": 2,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-03",
+      "monthKey": "2026-12",
+      "studentId": "siswa-03",
+      "studentName": "Armina Mutiara Azzahara",
+      "studentAbsen": 3,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-04",
+      "monthKey": "2026-12",
+      "studentId": "siswa-04",
+      "studentName": "Arvel Praditama Firdaus",
+      "studentAbsen": 4,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-05",
+      "monthKey": "2026-12",
+      "studentId": "siswa-05",
+      "studentName": "Belva Nimeesha Pahlevi",
+      "studentAbsen": 5,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-06",
+      "monthKey": "2026-12",
+      "studentId": "siswa-06",
+      "studentName": "Cheyza Laila Majidah",
+      "studentAbsen": 6,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-07",
+      "monthKey": "2026-12",
+      "studentId": "siswa-07",
+      "studentName": "Faa'iq Abdul Khosi",
+      "studentAbsen": 7,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-08",
+      "monthKey": "2026-12",
+      "studentId": "siswa-08",
+      "studentName": "Fadila Nur Faizah",
+      "studentAbsen": 8,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-09",
+      "monthKey": "2026-12",
+      "studentId": "siswa-09",
+      "studentName": "Fadli Muhammad Hafizh",
+      "studentAbsen": 9,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-10",
+      "monthKey": "2026-12",
+      "studentId": "siswa-10",
+      "studentName": "Ghina Uswah Karima",
+      "studentAbsen": 10,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-11",
+      "monthKey": "2026-12",
+      "studentId": "siswa-11",
+      "studentName": "Kiandra Iwana Putri",
+      "studentAbsen": 11,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-12",
+      "monthKey": "2026-12",
+      "studentId": "siswa-12",
+      "studentName": "Lady Calysta Rachma Dyantika",
+      "studentAbsen": 12,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-13",
+      "monthKey": "2026-12",
+      "studentId": "siswa-13",
+      "studentName": "Muhammad El Qowiyyul Amin",
+      "studentAbsen": 13,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-14",
+      "monthKey": "2026-12",
+      "studentId": "siswa-14",
+      "studentName": "Muhammad Fawwaz Dzakir",
+      "studentAbsen": 14,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-15",
+      "monthKey": "2026-12",
+      "studentId": "siswa-15",
+      "studentName": "Muhammad Haikal Lutviansyah",
+      "studentAbsen": 15,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-16",
+      "monthKey": "2026-12",
+      "studentId": "siswa-16",
+      "studentName": "Muhammad Subhan Wildan Fauzi",
+      "studentAbsen": 16,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-17",
+      "monthKey": "2026-12",
+      "studentId": "siswa-17",
+      "studentName": "Muhammad Syahbi Albiyan Sururi",
+      "studentAbsen": 17,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-18",
+      "monthKey": "2026-12",
+      "studentId": "siswa-18",
+      "studentName": "Muhammad Wafa Rahiq Makhtum",
+      "studentAbsen": 18,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-19",
+      "monthKey": "2026-12",
+      "studentId": "siswa-19",
+      "studentName": "Nafiddien Maliyana",
+      "studentAbsen": 19,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-20",
+      "monthKey": "2026-12",
+      "studentId": "siswa-20",
+      "studentName": "Najila Alfia Mumtaz",
+      "studentAbsen": 20,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-21",
+      "monthKey": "2026-12",
+      "studentId": "siswa-21",
+      "studentName": "Patrialis Nur Agni Al Hasby",
+      "studentAbsen": 21,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-22",
+      "monthKey": "2026-12",
+      "studentId": "siswa-22",
+      "studentName": "Pranaja Banu Abhirama",
+      "studentAbsen": 22,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-23",
+      "monthKey": "2026-12",
+      "studentId": "siswa-23",
+      "studentName": "Qairen Khansa Shafiradewi",
+      "studentAbsen": 23,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-24",
+      "monthKey": "2026-12",
+      "studentId": "siswa-24",
+      "studentName": "Ratu Diena Yasmin",
+      "studentAbsen": 24,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-25",
+      "monthKey": "2026-12",
+      "studentId": "siswa-25",
+      "studentName": "Raya Fauzan Nurjamil",
+      "studentAbsen": 25,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-26",
+      "monthKey": "2026-12",
+      "studentId": "siswa-26",
+      "studentName": "Rayhan Mahardika Putra",
+      "studentAbsen": 26,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-27",
+      "monthKey": "2026-12",
+      "studentId": "siswa-27",
+      "studentName": "Riri Huriati Azra",
+      "studentAbsen": 27,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-28",
+      "monthKey": "2026-12",
+      "studentId": "siswa-28",
+      "studentName": "Riyana Ardefta Afriliani",
+      "studentAbsen": 28,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-29",
+      "monthKey": "2026-12",
+      "studentId": "siswa-29",
+      "studentName": "Sabitah Aruna Widyatamaka",
+      "studentAbsen": 29,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-30",
+      "monthKey": "2026-12",
+      "studentId": "siswa-30",
+      "studentName": "Sayu Ngurah Muqit Indraprameswari",
+      "studentAbsen": 30,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-31",
+      "monthKey": "2026-12",
+      "studentId": "siswa-31",
+      "studentName": "Widyana Althafunnisa",
+      "studentAbsen": 31,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    },
+    {
+      "id": "2026-12_siswa-32",
+      "monthKey": "2026-12",
+      "studentId": "siswa-32",
+      "studentName": "Zahra Mufida Syahida",
+      "studentAbsen": 32,
+      "week1": false,
+      "week2": false,
+      "week3": false,
+      "week4": false,
+      "weeklyAmount": 5000,
+      "note": "",
+      "updatedByName": "Armina Mutiara Azzahara",
+      "updatedAt": "2026-12-01T05:52:10.102Z"
+    }
+  ],
+  "cashExpenses": [],
+  "groupSets": [
+    {
+      "id": "grp-piket-x03",
+      "title": "Kelompok Piket Harian X-03",
+      "mode": "count",
+      "strategy": "zigzag",
+      "createdByName": "Raya Fauzan Nurjamil",
+      "createdByRole": "ketua_kelas",
+      "createdAt": "2026-12-01T05:52:10.102Z",
+      "groups": [
+        {
+          "groupNumber": 1,
+          "leaderId": "siswa-05",
+          "memberIds": [
+            "siswa-05",
+            "siswa-09",
+            "siswa-16",
+            "siswa-23",
+            "siswa-30",
+            "siswa-32"
+          ]
+        },
+        {
+          "groupNumber": 2,
+          "leaderId": "siswa-03",
+          "memberIds": [
+            "siswa-03",
+            "siswa-04",
+            "siswa-06",
+            "siswa-08",
+            "siswa-14",
+            "siswa-27",
+            "siswa-29"
+          ]
+        },
+        {
+          "groupNumber": 3,
+          "leaderId": "siswa-02",
+          "memberIds": [
+            "siswa-02",
+            "siswa-15",
+            "siswa-17",
+            "siswa-19",
+            "siswa-20",
+            "siswa-28",
+            "siswa-31"
+          ]
+        },
+        {
+          "groupNumber": 4,
+          "leaderId": "siswa-01",
+          "memberIds": [
+            "siswa-01",
+            "siswa-07",
+            "siswa-10",
+            "siswa-11",
+            "siswa-13",
+            "siswa-26"
+          ]
+        },
+        {
+          "groupNumber": 5,
+          "leaderId": "siswa-12",
+          "memberIds": [
+            "siswa-12",
+            "siswa-18",
+            "siswa-21",
+            "siswa-22",
+            "siswa-24",
+            "siswa-25"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KelasKu — Portal Siswa & Kas Bendahara",
+  "description": "Portal informasi kelas, jadwal mata pelajaran, kegiatan siswa, dan pencatatan uang kas mingguan bendahara dengan login akun sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
